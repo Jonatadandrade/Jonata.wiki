@@ -19,6 +19,4 @@ para cada problema identificado.&gt;
 | ----------- | ----------- |
 | Que afeta... | &lt;Que stakeholders são afetados por este problema? Como?&gt;|
 | O impacto disto é... | &lt;Que tipo de consequência prática isto ocasiona?&gt; |
-| A solução seria... | &lt;Liste os requisitos esperados da solução a ser construída, relacionados ao problema
-
-identificado. Tecnologias específicas para a solução do problema apresentado&gt; |
+| A solução seria... | &lt;Liste os requisitos esperados da solução a ser construída, relacionados ao problema identificado. Tecnologias específicas para a solução do problema apresentado&gt; |
