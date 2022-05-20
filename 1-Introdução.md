@@ -17,5 +17,6 @@ negócio quando a nova solução for implantada. Recomenda-se utilizar uma tabel
 para cada problema identificado.&gt;
 | O problema é... | &lt;Descreva brevemente o problema identificado e as expectativas do cliente/usuário para sua solução.&gt; |
 | ----------- | ----------- |
-| Que afeta... | Title |
+| Que afeta... | &lt;Que stakeholders são afetados por este problema? Como?&gt;|
+| Paragraph | Text |
 | Paragraph | Text |
