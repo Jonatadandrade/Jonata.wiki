@@ -16,6 +16,6 @@ Deve-se utilizar o tempo presente para falar do problema atual e tempo futuro pa
 negócio quando a nova solução for implantada. Recomenda-se utilizar uma tabela, como a descrita abaixo,
 para cada problema identificado.&gt;
 | O problema é... | &lt;Descreva brevemente o problema identificado e as expectativas do cliente/usuário para sua solução.&gt; |
-| ----------- | ----------- |
+| Que afeta... | ----------- |
 | Que afeta... | Title |
 | Paragraph | Text |
