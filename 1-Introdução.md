@@ -15,7 +15,9 @@ objetivo é motivar não apenas esses clientes/usuários como também a própria
 Deve-se utilizar o tempo presente para falar do problema atual e tempo futuro para falar da situação do
 negócio quando a nova solução for implantada. Recomenda-se utilizar uma tabela, como a descrita abaixo,
 para cada problema identificado.&gt;
-| O problema é... | Description |
+| O problema é... | &lt;Descreva brevemente o problema identificado e as expectativas do cliente/usuário para
+
+sua solução.&gt; |
 | ----------- | ----------- |
-| Header | Title |
+| Que afeta... | Title |
 | Paragraph | Text |
