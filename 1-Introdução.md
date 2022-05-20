@@ -18,5 +18,7 @@ para cada problema identificado.&gt;
 | O problema é... | &lt;Descreva brevemente o problema identificado e as expectativas do cliente/usuário para sua solução.&gt; |
 | ----------- | ----------- |
 | Que afeta... | &lt;Que stakeholders são afetados por este problema? Como?&gt;|
-| Paragraph | Text |
-| Paragraph | Text |
+| O impacto disto é... | &lt;Que tipo de consequência prática isto ocasiona?&gt; |
+| A solução seria... | &lt;Liste os requisitos esperados da solução a ser construída, relacionados ao problema
+
+identificado. Tecnologias específicas para a solução do problema apresentado&gt; |
